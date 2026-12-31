@@ -68,3 +68,4 @@ footer .serif{font-size:23px;white-space:nowrap}footer p{flex-basis:100%;font-si
 .promise .link{color:inherit;text-decoration-color:currentColor}
 .doc{max-width:720px;margin:auto;padding:56px 24px 100px}.doc h1{font-size:clamp(42px,6vw,60px)}.doc h2{font-size:30px;margin:44px 0 12px}.doc p,.doc li{color:var(--slate)}.doc p+p{margin-top:14px}.doc ul{padding-left:22px;margin-bottom:14px}.doc li{margin:8px 0}.doc .lead{font-size:20px;margin-top:20px}
 .only-dark,[data-theme=dark] .only-light{display:none}[data-theme=dark] .only-dark{display:block}
+.hero .rip{display:none}
